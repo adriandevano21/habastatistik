@@ -1,0 +1,511 @@
+/*
+Theme Name: NewsMedia
+Theme URI: https://themearile.com/newsmedia-theme/
+Template: designexo
+Author: ThemeArile
+Author URI: https://themearile.com
+Description: NewsMedia is a fast, fully customizable modern WordPress theme for blogs, news, personal portfolio, business, enterprises website, and online store with professional design. Designed with a user-friendly approach so can be handled with ease even by the newbies who do not have any knowledge about websites and templates. It comes with a dark proficient layout and great color scheme. It has some exotic features like clean code, advanced typography, sticky menu, logo upload, header image, Bootstrap 4 framework, built with SEO in mind, and being Mobile-ready, translation ready (WPML, Polylang) and it's built to be beautiful on all screen sizes. This theme supports the best Elementor page builder to create, edit, and update page designs as per the requirement. NewsMedia also supports popular free and premium WordPress plugins such as Elementor, Yoast SEO, WooCommerce, Contact Form 7, Jetpack, Google Analytics, and much more. Check the demo of Designexo Pro https://themearile.com/designexo-pro-theme/.
+Version: 11.2
+Tested up to: 6.3
+Requires PHP: 5.6
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: newsmedia
+Tags: one-column, two-columns ,right-sidebar, flexible-header, custom-background, custom-header, custom-menu, editor-style, featured-images, footer-widgets, post-formats, theme-options, threaded-comments, rtl-language-support, translation-ready, full-width-template, custom-logo, blog, news, e-commerce, portfolio
+*/
+
+/*--------------------------------------------------
+=>> Body Custom Background Css
+--------------------------------------------------*/
+
+body.custom-background .theme-bg-dark,
+body.custom-background .theme-bg-default, 
+body.custom-background .theme-blog.theme-bg-grey {
+    background-color: transparent !important;
+}
+
+/*--------------------------------------------------
+=>> Page Header Area
+--------------------------------------------------*/
+
+.theme-page-header-area {
+    padding: 7.9375rem 0 7.9375rem 0;
+}
+.page-header-title h1 {
+    text-transform: capitalize;
+	letter-spacing: 1px;
+}
+
+/*--------------------------------------------------
+=>> Slider Section
+--------------------------------------------------*/
+
+.theme-slider-content .theme-caption-bg2 .title-large {
+    font-size: 4.5rem;
+    margin-top: -0.938rem;
+    line-height: 1.2;
+    color: #ffffff;
+    text-shadow: 0px 2px 7px rgb(0 0 0 / 50%);
+    margin-bottom: 1.5625rem;
+    letter-spacing: 1px;
+}
+.theme-slider-content .theme-caption-bg2 .sub-title {
+    color: #111;
+    text-shadow: none;
+    display: inline-block;
+    padding: 5px 8px 5px 14px;
+}
+.theme-caption-bg.align-center {
+    margin: 0 auto;
+    width: 70%;
+}
+.theme-main-slider .overlay {
+    background-color: rgba(0,0,0,0.2);
+}
+.theme-slider-content .theme-caption-bg .title-large, 
+.theme-slider-content .theme-caption-bg2 .title-large {
+    text-transform: capitalize;
+	letter-spacing: 1px;
+}
+.theme-slider-content .sub-title {
+    text-transform: uppercase;
+	letter-spacing: 3px;
+}
+#theme-main-slider .item {
+    height: 600px;
+}
+
+/*--------------------------------------------------
+=>> Theme Section Title & Subtitle 
+--------------------------------------------------*/
+
+h2, .theme-section-module .theme-section-title {
+    text-transform: capitalize;
+	letter-spacing: 1px;
+}
+
+/*--------------------------------------------------
+=>> Theme Service Area
+--------------------------------------------------*/
+
+.theme-services .service-title {
+    text-transform: capitalize;
+	letter-spacing: 1px;
+}
+.service-links a {
+	text-transform: capitalize;
+	letter-spacing: 1px;
+	font-weight: 600;
+}
+.theme-services .service-title a {
+    position: relative;
+    z-index: 1;
+}
+.theme-services .service-content:hover .service-links a, 
+.theme-services .service-content:focus .service-links a, 
+.theme-services .service-content-two:hover .service-links a, 
+.theme-services .service-content-two:focus .service-links a { 
+    color: #fff;
+}
+.theme-services .service-content-two { 
+	position: relative; 
+	margin: 0 0 3.125rem; 
+	transition: all 0.3s;
+}
+.theme-services .service-content-thumbnail-two { 
+    position: relative;
+    transition: all 0.3s;
+    text-align: center;
+    margin-right: 1.500rem;
+    width: 3.875rem;
+    height: 3.875rem;
+}
+.theme-services .service-content-thumbnail-two,
+.theme-services .service-content-thumbnail-two a {  
+	z-index: 1;  
+	background: transparent;
+    border-radius: 0;
+	font-size: 3rem;
+	line-height: 1;
+	padding: 0; 
+	position: relative; 
+	-webkit-transition: .3s cubic-bezier(.53,.645,.51,1.34);
+    -o-transition: .3s cubic-bezier(.53,.645,.51,1.34);
+    transition: .3s cubic-bezier(.53,.645,.51,1.34);
+
+}
+
+/*--------------------------------------------------
+=>> Theme Project Area   
+--------------------------------------------------*/
+
+.theme-project .theme-project-content .theme-project-title {
+    text-transform: capitalize;
+	letter-spacing: 1px;
+}
+
+/*--------------------------------------------------
+=>> Navbar Menu
+--------------------------------------------------*/
+
+.navbar .nav .menu-item .nav-link {
+    text-transform: capitalize;
+	letter-spacing: 1px;
+}
+.navbar .nav .menu-item .dropdown-item {
+    text-transform: capitalize;
+	letter-spacing: 1px;
+}
+
+/*--------------------------------------------------
+=>> Testimonial Section
+--------------------------------------------------*/
+
+.theme-testimonial-overlay {
+    background-color: rgba(0,0,0,0.7) !important;
+}
+/*--------------------------------------------------
+=>> Blog Section
+--------------------------------------------------*/
+.entry-content {
+    overflow: unset;
+}
+ul.wp-block-rss { 
+	list-style: disc;
+}
+blockquote:last-child { margin-bottom: 0; }
+
+/*Table Color Styles*/
+table, th, td { border: 1px solid #333; }
+thead th { border-bottom: 2px solid #333; }
+th { background: #202020; color: #fff; }
+/*wp-block-calendar*/
+.wp-block-calendar table.wp-calendar-table th {
+	background: #202020;
+}
+.wp-block-calendar tbody td, .wp-block-calendar th {
+	border: 1px solid #333;
+}
+.wp-block-calendar tbody td {
+	color: #ddd;
+}
+.theme-blog .post .entry-title {
+    text-transform: capitalize;
+	letter-spacing: 1px;
+}
+.entry-meta {
+    text-transform: capitalize;
+	letter-spacing: 1px;
+}
+.comment-detail-title {
+    text-transform: capitalize;
+	letter-spacing: 1px;
+}
+.reply a {
+    text-transform: capitalize;
+	letter-spacing: 1px;
+}
+.theme-comment-title h4 {
+    text-transform: capitalize;
+	letter-spacing: 1px;
+}
+.widget .widget-title {
+    text-transform: capitalize;
+	letter-spacing: 1px;
+}
+
+/*--------------------------------------------------
+=>> Theme Blog Area List View
+--------------------------------------------------*/
+
+.theme-blog.list-view-news .post {
+    background-color: transparent;
+	border: none;
+}
+.theme-blog.list-view-news .post:hover {
+    box-shadow: none;
+}
+.theme-blog.list-view-news .post-thumbnail { 
+	width: 20.625rem; 
+	margin-right: 1.5rem;	
+} 
+.theme-blog.list-view-news .container .post-thumbnail { 
+	width: 14.625rem; 
+} 
+body.blog .theme-blog.list-view-news .container .post-thumbnail { 
+	width: 20.625rem; 
+} 
+body.blog .theme-blog.list-view-news .container-full .post-thumbnail { 
+	width: 27rem;
+}
+body.blog .theme-blog.list-view-news .post-thumbnail .posted-on {
+	position: absolute;
+    top: 0;
+    left: 0;	
+	z-index: 1;
+    box-shadow: rgba(0, 0, 0, 0.20) 1px 1px 10px;
+}
+body.blog .theme-blog.list-view-news .post-thumbnail .posted-on time.days {
+	padding-top: 1px;
+}
+body.blog .theme-blog.list-view-news .post-thumbnail .posted-on time.days small.months {
+    color: #fff;
+    background: #18191b;
+    border-bottom: solid 0px transparent;
+	padding: 0.1525rem 0 0.1525rem 0;
+	letter-spacing: 5px;
+}
+.theme-blog.list-view-news .post .entry-header {
+    margin: 0 0 0.625rem;
+}
+.theme-blog.list-view-news .post .entry-header::before { 
+	display: none;
+}
+.theme-blog.list-view-news .post .entry-title { 
+	font-size: 1.5rem; 
+}
+.theme-blog.list-view-news .post-content {
+    padding: 0 0.625rem 0 1.875rem;
+}
+.theme-blog.list-view-news .post-content {
+    padding: 0 0.625rem 0 0rem;
+}
+@media (max-width: 992px) { 
+	body.page-template-blog-modern-list-view-with-sidebar .theme-blog.list-view-news .container-full .post-thumbnail { 
+		width: 20rem;
+	}
+	body.page-template-blog-modern-list-view-with-sidebar .theme-blog.list-view-news .post-thumbnail .posted-on {
+		width: auto;
+	}
+}
+@media (max-width: 500px) { 
+	.theme-blog.list-view-news .post {
+		display: block;
+		align-items: normal;
+	}
+	.theme-blog.list-view-news .post-thumbnail, 
+	.theme-blog.list-view-news .container .post-thumbnail, 
+	body.blog .theme-blog.list-view-news .container .post-thumbnail, 
+	body.blog .theme-blog.list-view-news .container-full .post-thumbnail	{
+		width: 100%; 
+		margin-bottom: 1.375rem;
+	}	
+	.theme-blog.list-view-news .post-content, 
+	.theme-blog.list-view-news .container .post-content	{
+		padding: 0;
+	}
+}
+
+/*-----------------------------------------------------
+=>> Sidebar Widget Style Css According to WordPress 5.8
+-----------------------------------------------------*/
+
+.sidebar .widget .wp-block-group .wp-block-media-text, 
+.sidebar .widget .wp-block-group .wp-block-embed,
+.sidebar .widget .wp-block-group .wp-block-image, 
+.sidebar .widget .wp-block-group .wp-block-buttons, 
+.sidebar .widget .wp-block-group .wp-block-columns, 
+.sidebar .widget .wp-block-group .logged-out,
+.sidebar .widget .wp-block-group .wp-block-pullquote {
+    padding: 1.563rem 1.000rem 1.563rem;
+}
+.sidebar .widget .wp-block-group .wp-block-latest-comments__comment-meta {
+	font-weight: 600;
+	line-height: 1.5;
+}
+.sidebar .widget .wp-block-group .wp-block-latest-comments__comment-excerpt p, 
+.sidebar .widget .wp-block-group .wp-block-latest-comments__comment-date {
+	font-size: 1rem;
+}
+.sidebar .widget .wp-block-group .wp-block-latest-comments .wp-block-latest-comments__comment:first-child {
+	margin-top: 0;
+	padding-top: 0;
+}
+.sidebar .widget .wp-block-group .wp-block-verse {
+	margin: 1.563rem 1.000rem 1.563rem;
+	background: #202020;
+	color: #ddd;
+}
+.sidebar .widget .wp-block-group .wp-block-quote {
+	margin: 1.563rem 1.000rem 1.563rem;
+}
+.theme-blog .wp-block-latest-comments__comment-meta .wp-block-latest-comments__comment-date, 
+.theme-blog .wp-block-latest-comments__comment-excerpt p {
+	font-size: 1rem;
+}
+.sidebar .widget .wp-block-group .wp-block-cover {
+	margin: 1.563rem 1.000rem 1.563rem;
+	width: 90%;
+}
+.sidebar .widget .wp-block-search .wp-block-search__label {
+    line-height: normal;
+}
+.sidebar .widget .wp-block-group .wp-block-latest-posts__list.wp-block-latest-posts li a {
+	font-weight: 600;
+}
+.sidebar .widget .wp-block-group .widget.widget_meta {
+	margin-bottom: 0;
+}
+.sidebar .widget .wp-block-group ul li:first-child, 
+.sidebar .widget .wp-block-group ol li:first-child {
+    padding-top: 0;
+}
+.sidebar .widget .wp-block-group .wp-block-rss .wp-block-rss__item-title > a {
+	font-weight: 600;
+}
+.sidebar .widget .wp-block-group .wp-block-pullquote {
+	margin-bottom: 0;
+}
+.sidebar .widget .wp-block-group .wp-block-pullquote blockquote {
+	margin-top: 0;
+	margin-bottom: 0;
+}
+.sidebar .widget .wp-block-group .wp-block-pullquote p {
+    padding-bottom: 0;
+}
+.sidebar .widget .wp-block-group .wp-block-tag-cloud a:hover, 
+.sidebar .widget .wp-block-group .wp-block-tag-cloud a:focus {
+    color: #fff !important;
+}
+.theme-blog .post .wp-block-quote.is-style-large {
+	padding: 1.1rem 1.25rem;
+}
+.sidebar .widget .wp-block-group .wp-block-table {
+	padding: 1.563rem 1.000rem 1.563rem;
+	margin-bottom: 0;
+}
+.sidebar .widget .wp-block-group .wp-block-preformatted {
+	margin: 1.563rem 1.000rem 1.563rem;
+}
+.sidebar .widget .wp-block-group .is-nowrap {
+	margin: 1.563rem 1.000rem 1.563rem;
+}
+.sidebar .widget .wp-block-group .is-vertical {
+	margin: 1.563rem 1.000rem 1.563rem;
+}
+.sidebar .widget.widget_block .wp-block-group p {
+	padding: 0.78125rem 1.000rem 0.78125rem;
+}
+.sidebar .widget .wp-block-group ol.wp-block-latest-comments .wp-block-latest-comments__comment-excerpt p {
+	padding: 0;
+}
+.sidebar .widget.widget_block .wp-block-group .wp-block-quote p, 
+.sidebar .widget.widget_block .wp-block-group .wp-block-pullquote p {
+	padding: 0;
+}
+.theme-blog .post .entry-content ol.wp-block-latest-comments .wp-block-latest-comments__comment {
+	    border-bottom: 1px solid #333;
+}
+.theme-blog .post .entry-content ol.wp-block-latest-comments .wp-block-latest-comments__comment:last-child {
+	    border-bottom: none;
+}
+.theme-blog .post .entry-content ol.wp-block-latest-comments .wp-block-latest-comments__comment article {
+	margin-bottom: 1rem;
+}
+.sidebar .widget .wp-block-group .is-nowrap p, 
+.sidebar .widget .wp-block-group .is-vertical p {
+	padding: 0;
+}
+.sidebar .widget .wp-block-group .wp-block-media-text {
+	margin-bottom: 0;
+}
+.sidebar .widget .wp-block-group .wp-block-image, 
+.sidebar .widget .wp-block-group .wp-block-image figcaption {
+	margin-bottom: 0;
+}
+.theme-blog .post .mejs-controls a.mejs-horizontal-volume-slider {
+	color: transparent;
+}
+.theme-blog .post .entry-content ul:last-child {
+	margin-bottom: 0;
+}
+.theme-blog .post .entry-content ol.wp-block-latest-comments {
+	padding-left: 2rem;
+}
+.theme-blog .post .entry-content ul.wp-block-archives {
+	margin-left: 1.125rem;
+    list-style: disc;
+	padding-left: 1.5rem;
+}
+.theme-blog .post .entry-content ul.wp-block-rss {
+    padding-left: 1.5rem;
+}
+.theme-blog .post .entry-content pre.wp-block-code, 
+.theme-blog .post .entry-content pre.wp-block-preformatted {
+	background-color: #202020;
+	color: #ddd;
+}
+.theme-blog .post .entry-content .wp-block-verse {
+	background-color: #202020;
+	color: #ddd;
+}
+.sidebar .widget .wp-block-pullquote cite {
+	z-index: 1;
+}
+.sidebar .widget .wp-block-group .wp-block-columns {
+	margin-bottom: 0;
+}
+.sidebar .widget .wp-block-group .is-layout-flow h2 {
+	border-left: 0 none;
+}
+.sidebar .widget .wp-block-group .wp-block-details {
+    margin: 1.563rem 1rem 1.563rem;
+}
+.theme-blog .post .entry-content ul li {
+	margin-bottom: 10px;
+}
+.theme-blog .post .entry-content ul li:last-child {
+	margin-bottom: 0;
+}
+.theme-blog .post .entry-content ol li {
+	margin-bottom: 10px;
+}
+.theme-blog .post .entry-content ol li:last-child {
+	margin-bottom: 0;
+}
+
+
+/*------------------------------------------------------------
+=>> Footer Sidebar Widget Style Css According to WordPress 5.8
+------------------------------------------------------------*/
+
+.footer-sidebar .widget .wp-block-group .wp-block-latest-comments__comment-meta {
+	font-weight: 600;
+}
+.footer-sidebar .widget .wp-block-group .wp-block-latest-comments__comment-excerpt p, 
+.footer-sidebar .widget .wp-block-group .wp-block-latest-comments__comment-date {
+	font-size: 1rem;
+}
+.footer-sidebar .widget .wp-block-group .wp-block-latest-posts__list.wp-block-latest-posts li a {
+	font-weight: 600;
+}
+.footer-sidebar .widget .wp-block-group ul li:first-child, 
+.footer-sidebar .widget .wp-block-group ol li:first-child {
+    padding-top: 0px;
+}
+.footer-sidebar .widget .wp-block-group .wp-block-rss .wp-block-rss__item-title > a {
+	font-weight: 600;
+}
+.footer-sidebar .widget .wp-block-group .wp-block-pullquote p {
+    padding-bottom: 0;
+}
+.footer-sidebar .widget .wp-block-group .wp-block-verse {
+	background: #202020;
+	color: #cccccc;
+}
+.footer-sidebar .widget .wp-block-pullquote cite {
+	z-index: 1;
+}
+@media (max-width: 500px) { 
+	.footer-sidebar { 
+		padding: 4rem 0 0.875rem; 
+	} 
+}
+.footer-sidebar .widget .wp-block-group .is-nowrap h1:after,
+.footer-sidebar .widget .wp-block-group .is-nowrap h2:after,
+.footer-sidebar .widget .wp-block-group .is-nowrap h3:after,
+.footer-sidebar .widget .wp-block-group .is-nowrap h4:after, 
+.footer-sidebar .widget .wp-block-group .is-nowrap h5:after, 
+.footer-sidebar .widget .wp-block-group .is-nowrap h6:after {
+	display: none;
+}

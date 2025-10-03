@@ -1,0 +1,4 @@
+<?php
+/**
+ * Tema WP mading.....
+ */
